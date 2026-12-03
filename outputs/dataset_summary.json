@@ -1,0 +1,35 @@
+{
+  "dataset": "Titanic survival",
+  "rows": 891,
+  "input_features_before_encoding": 13,
+  "survived_count": 342,
+  "died_count": 549,
+  "survival_rate": 0.3838383838383838,
+  "missing_values_in_model_input": {
+    "age": 177
+  },
+  "missing_values_in_original_source": {
+    "age": 177,
+    "embarked": 2,
+    "deck": 688,
+    "embark_town": 2
+  },
+  "feature_columns": [
+    "pclass",
+    "sex",
+    "age",
+    "sibsp",
+    "parch",
+    "fare",
+    "embarked",
+    "who",
+    "deck",
+    "family_size",
+    "fare_per_person",
+    "is_alone",
+    "has_cabin"
+  ],
+  "cv_protocol": "RepeatedStratifiedKFold(n_splits=5, n_repeats=10)",
+  "tree_count_per_ensemble": 25,
+  "random_seed": 2026
+}

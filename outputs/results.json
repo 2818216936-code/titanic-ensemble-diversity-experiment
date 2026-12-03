@@ -1,0 +1,128 @@
+{
+  "dataset": {
+    "dataset": "Titanic survival",
+    "rows": 891,
+    "input_features_before_encoding": 13,
+    "survived_count": 342,
+    "died_count": 549,
+    "survival_rate": 0.3838383838383838,
+    "missing_values_in_model_input": {
+      "age": 177
+    },
+    "missing_values_in_original_source": {
+      "age": 177,
+      "embarked": 2,
+      "deck": 688,
+      "embark_town": 2
+    },
+    "feature_columns": [
+      "pclass",
+      "sex",
+      "age",
+      "sibsp",
+      "parch",
+      "fare",
+      "embarked",
+      "who",
+      "deck",
+      "family_size",
+      "fare_per_person",
+      "is_alone",
+      "has_cabin"
+    ],
+    "cv_protocol": "RepeatedStratifiedKFold(n_splits=5, n_repeats=10)",
+    "tree_count_per_ensemble": 25,
+    "random_seed": 2026
+  },
+  "cross_validation_summary": [
+    {
+      "model": "单决策树",
+      "accuracy_mean": 0.799428,
+      "accuracy_sd": 0.023267,
+      "f1_mean": 0.731339,
+      "f1_sd": 0.033374,
+      "auc_mean": 0.830061,
+      "auc_sd": 0.031636,
+      "precision_mean": 0.753224,
+      "precision_sd": 0.03716,
+      "recall_mean": 0.71289,
+      "recall_sd": 0.049315,
+      "member_accuracy_mean": 0.799428,
+      "member_f1_mean": 0.731339,
+      "member_auc_mean": 0.830061,
+      "disagreement_mean": NaN,
+      "disagreement_sd": NaN
+    },
+    {
+      "model": "低多样性投票",
+      "accuracy_mean": 0.799653,
+      "accuracy_sd": 0.022465,
+      "f1_mean": 0.730952,
+      "f1_sd": 0.033472,
+      "auc_mean": 0.836471,
+      "auc_sd": 0.030815,
+      "precision_mean": 0.754365,
+      "precision_sd": 0.03462,
+      "recall_mean": 0.711125,
+      "recall_sd": 0.050546,
+      "member_accuracy_mean": 0.799371,
+      "member_f1_mean": 0.730831,
+      "member_auc_mean": 0.830104,
+      "disagreement_mean": 0.01631,
+      "disagreement_sd": 0.01166
+    },
+    {
+      "model": "高多样性投票",
+      "accuracy_mean": 0.82322,
+      "accuracy_sd": 0.027276,
+      "f1_mean": 0.750617,
+      "f1_sd": 0.040924,
+      "auc_mean": 0.87243,
+      "auc_sd": 0.029077,
+      "precision_mean": 0.819993,
+      "precision_sd": 0.053602,
+      "recall_mean": 0.695912,
+      "recall_sd": 0.060234,
+      "member_accuracy_mean": 0.778143,
+      "member_f1_mean": 0.698076,
+      "member_auc_mean": 0.802406,
+      "disagreement_mean": 0.183803,
+      "disagreement_sd": 0.016603
+    }
+  ],
+  "holdout_metrics": [
+    {
+      "model": "单决策树",
+      "accuracy": 0.762332,
+      "f1": 0.690058,
+      "auc": 0.82329,
+      "precision": 0.694118,
+      "recall": 0.686047,
+      "holdout_accuracy": 0.762332,
+      "holdout_member_accuracy": 0.762332,
+      "holdout_disagreement": NaN
+    },
+    {
+      "model": "低多样性投票",
+      "accuracy": 0.766816,
+      "f1": 0.694118,
+      "auc": 0.835172,
+      "precision": 0.702381,
+      "recall": 0.686047,
+      "holdout_accuracy": 0.766816,
+      "holdout_member_accuracy": 0.766457,
+      "holdout_disagreement": 0.009058
+    },
+    {
+      "model": "高多样性投票",
+      "accuracy": 0.802691,
+      "f1": 0.721519,
+      "auc": 0.821889,
+      "precision": 0.791667,
+      "recall": 0.662791,
+      "holdout_accuracy": 0.802691,
+      "holdout_member_accuracy": 0.758206,
+      "holdout_disagreement": 0.166368
+    }
+  ]
+}
